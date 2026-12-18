@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="內埔農工生成式 AI 融入教學實作研習，五個重點、四件教師網站成果、研習簽到表與115年12月2日活動照片。">
 <title>生成式 AI 融入教學實作｜內埔農工研習紀錄</title>
 <style>
@@ -51,6 +51,117 @@ dialog{padding:0;border:0;border-radius:12px;color:var(--ink);box-shadow:0 22px 
 @media(prefers-reduced-motion:reduce){.slide.active{animation:none}.progress{transition:none}}
 @page{size:13.333333in 7.5in;margin:0}
 @media print{html,body{background:white;margin:0!important;padding:0!important;width:1280px;height:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact}.app-header,.controls,.progress,dialog{display:none!important}.deck-shell{display:block;position:static;box-shadow:none;width:1280px;height:auto;margin:0;aspect-ratio:auto}.slide,.slide.active,.slide[aria-hidden="true"]{display:block!important;visibility:visible!important;position:relative!important;transform:none!important;width:1280px;height:720px;break-after:page;page-break-after:always;animation:none!important}.slide:last-child{break-after:auto;page-break-after:auto}.zoomable{cursor:default}}
+
+/* Phone and tablet reading layouts. Desktop and print retain the slide canvas. */
+@media screen and (max-width:1100px){
+ html{scroll-padding-bottom:100px}
+ body{padding-bottom:calc(94px + env(safe-area-inset-bottom,0px));overflow-x:hidden}
+ .app-header{height:48px;padding:0 24px;font-size:12px;gap:12px}
+ .app-header .context,.hint{display:none}
+ .deck-shell{width:calc(100% - 32px);max-width:1000px;height:auto;aspect-ratio:auto;margin:12px auto 20px;touch-action:pan-y pinch-zoom}
+ .slide{position:relative;inset:auto;width:100%;height:auto;min-height:calc(100dvh - 168px);transform:none;padding:clamp(22px,4vw,36px);overflow:visible;gap:24px}
+ .slide.active{display:flex;flex-direction:column}
+ .slide>*{min-width:0}
+ .slide>header{position:static;inset:auto;width:auto;margin:0;order:0}
+ .slide h2{font-size:clamp(26px,3.5vw,34px);line-height:1.38;white-space:normal;text-wrap:balance;margin-bottom:12px;overflow-wrap:anywhere}
+ .slide h3{font-size:22px;line-height:1.45}
+ .slide p{font-size:18px;line-height:1.7}
+ .slide .eyebrow{font-size:13px;line-height:1.55;letter-spacing:.07em;margin-bottom:12px}
+ .slide .sub{font-size:18px;line-height:1.7}
+ .slide :is(.overview-grid,.parts-content,.multi-content,.notebook-content,.build-content,.flow,.judgement-main,.judgement-callout,.gallery-mosaic,.closing-content,.resource-panel,.result-layout,.attendance-info){position:static;inset:auto;width:auto;height:auto;min-width:0;order:2}
+ .slide>.photo{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:4/3;order:1}
+ .slide .photo img{max-width:100%}
+ .slide .photo figcaption{left:13px;bottom:12px;font-size:12px}
+ .slide .rail{position:static;inset:auto;order:10;width:auto;margin-top:auto;padding-top:22px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;font-size:11px;line-height:1.65}
+ .rail .source-link{overflow-wrap:anywhere}
+ .rail .num{flex:none;white-space:nowrap}
+ .slide .line-block p,.slide .signal p,.slide .prompt p,.slide .skill-note p,.slide .attendance-info p,.slide .result-meta p{font-size:18px;line-height:1.7}
+ .slide .line-block{padding:18px 0}
+ .slide .line-block h3{margin-bottom:7px}
+ .slide .outcome{font-size:16px!important;line-height:1.7!important}
+ .overview-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+ .overview-list li{grid-template-columns:38px minmax(0,1fr);padding:15px 0}
+ .overview-list h3{font-size:20px;line-height:1.55}
+ .overview-list p{font-size:16px!important;line-height:1.6!important}
+ .overview-list span{font-size:25px}
+ .overview-grid>.photo{width:100%;height:auto;aspect-ratio:4/3;position:relative}
+ .parts .parts-content{order:0}
+ .parts .parts-photo{max-height:440px;aspect-ratio:4/3;order:2}
+ .parts-rows{margin-top:24px;padding:17px 0}
+ .parts-rows div{padding:0 8px;min-width:0}
+ .parts-rows b{font-size:28px}.parts-rows span{font-size:17px}
+ .prompt{margin-top:24px;padding-left:18px}.skill-note{margin-top:24px;padding-top:20px}
+ .flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+ .flow:before{display:none}.flow-step{padding-top:15px;border-top:1px solid #69928e}
+ .flow h3{font-size:23px;margin:15px 0 8px}.flow p{font-size:18px}.flow .platform{font-size:14px;line-height:1.6;display:block}
+ .integration h2{white-space:normal}
+ .judgement-main{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+ .signal h3{font-size:21px}.signal .detail{font-size:16px;line-height:1.7}.signal .signal-kicker{font-size:14px}
+ .slide .judgement-photo{aspect-ratio:16/8;max-height:280px;order:3}
+ .judgement-callout{font-size:18px;line-height:1.7;color:var(--muted);order:4!important}
+ .gallery-mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;gap:12px}
+ .gallery-mosaic .photo{aspect-ratio:4/3;width:100%;height:auto}
+ .gallery-mosaic .photo:first-child{grid-row:auto;grid-column:1/-1;aspect-ratio:16/9}
+ .deliverable{grid-template-columns:38px minmax(0,1fr);gap:10px;padding:17px 0}
+ .deliverable b{font-size:23px}.deliverable span{font-size:19px;line-height:1.7}
+ .slide .resource-panel{padding-top:23px;margin-top:6px}.resource-panel h3{margin-bottom:20px}.resource-panel a{font-size:18px;padding:5px 0}.resource-panel p{font-size:16px;line-height:1.8}
+ .result-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:25px;align-items:start}
+ .result-layout>div{min-width:0}.result-meta{padding-top:0}.result-meta h3{font-size:21px}.result-meta .line-block{padding:17px 0}.result-open{min-height:46px;padding:12px 18px;font-size:17px;line-height:1.5;margin-top:16px}
+ .browser-bar{height:31px;padding:0 10px}.browser-bar span{font-size:10px;margin-left:5px}
+ .slide .preview-caption{font-size:13px;line-height:1.7;margin-top:12px}
+ .site-visual{height:clamp(230px,32vw,390px)}.site-visual .outline-window{width:82%;height:auto;padding:26px}.outline-window h3{font-size:28px}.outline-window .small-title{font-size:12px;margin-bottom:15px}.result-index{right:15px;bottom:12px;font-size:70px}
+ .slide .attendance-sheet{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:595.2/841.92;order:1;max-height:none;align-self:start}
+ .attendance-info h3{font-size:21px}.attendance-actions{gap:12px}.attendance-actions button,.attendance-actions a{min-height:46px;padding:12px 16px;font-size:17px}.attendance-info .attendance-help{font-size:15px}
+ .controls{position:fixed;left:0;right:0;bottom:0;z-index:15;width:100%;max-width:none;height:auto;min-height:70px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:44px 58px 44px repeat(4,minmax(0,1fr));gap:5px;background:#e9eeebf5;border-top:1px solid #c6d3cc;box-shadow:0 -3px 20px #1837440d;backdrop-filter:blur(14px)}
+ .controls .grow,.controls .hint{display:none}.controls button{padding:8px 5px;min-height:44px;font-size:13px;line-height:1.35}.controls .arrow{width:auto;font-size:28px;padding:0}.controls .count{min-width:0;font-size:14px}
+ .progress{z-index:16;height:3px;bottom:0}
+ body:is(:fullscreen,.presentation-mode){padding-bottom:calc(94px + env(safe-area-inset-bottom,0px))}
+ body:is(:fullscreen,.presentation-mode) .deck-shell{width:calc(100% - 32px);max-width:1000px;height:auto;aspect-ratio:auto;margin:16px auto 20px}
+ body:is(:fullscreen,.presentation-mode) .controls{height:auto;min-height:70px;background:#173541f5}
+ dialog{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overflow:auto}
+ .toc,.notes{width:calc(100vw - 24px)}.dialog-head{position:sticky;top:0;z-index:2;background:var(--paper);padding:18px 22px;gap:12px}.dialog-head h2{font-size:21px;line-height:1.45}.close{min-width:44px;min-height:44px;flex:none}.toc-list{max-height:none;overflow:visible;padding:8px 22px 24px;grid-template-columns:1fr 1fr}.toc-list button{min-height:52px;padding:15px 0;line-height:1.6}.notes-content{font-size:18px;line-height:1.8;padding:22px}
+ .lightbox{padding-top:46px;width:calc(100vw - 24px);max-height:94dvh;overflow:auto}.lightbox img{max-height:75dvh;max-width:100%;margin:0 auto}.lightbox .close{top:0;right:0}.lightbox p{font-size:13px;line-height:1.6}
+ .attendance-dialog[open]{display:flex;flex-direction:column;width:calc(100vw - 24px);height:94dvh;max-height:94dvh;overflow:hidden}
+ .attendance-dialog .dialog-head{flex:none;position:relative;display:flex;flex-direction:column;align-items:stretch;padding:16px 20px;gap:12px}.attendance-dialog h2{font-size:19px;line-height:1.5;margin:0;padding-right:34px}
+ .attendance-toolbar{flex-wrap:wrap;gap:7px;align-items:center}.attendance-toolbar button,.attendance-toolbar a{min-height:40px;padding:8px 12px;font-size:14px;line-height:1.4}.attendance-toolbar .close{position:absolute;right:9px;top:7px;min-width:38px;min-height:38px;margin:0;padding:0;line-height:1}
+ .attendance-pane{height:auto;min-height:0;flex:1;padding:18px;overflow:auto}.attendance-toolbar output{min-width:42px;font-size:13px}
+ .slide.cover{padding:0;gap:0;min-height:0}
+ .cover .cover-copy{position:static;inset:auto;width:auto;order:0;padding:30px}
+ .cover .cover-photo{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:4/3;order:1}
+ .cover .cover-shade{display:none}.cover h1{font-size:clamp(38px,5.3vw,52px);line-height:1.25;margin-bottom:22px}.cover .eyebrow{margin-bottom:22px}.cover .cover-sub{font-size:21px;line-height:1.65;margin-bottom:0}.cover .date{font-size:17px;margin:23px 0 0}.cover-foot{position:static;inset:auto;order:3;font-size:12px;padding:20px 30px}
+}
+@media screen and (min-width:720px) and (max-width:1100px){
+ .slide:is(#slide-3,#slide-4,#slide-5,#slide-6,#slide-14,#slide-15).active{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 28px;align-items:start}
+ .slide:is(#slide-3,#slide-4,#slide-5,#slide-6,#slide-14,#slide-15)>header{grid-column:1/-1;grid-row:1}
+ .slide:is(#slide-3,#slide-4,#slide-5,#slide-6,#slide-14,#slide-15)>.rail{grid-column:1/-1;grid-row:3;align-self:end}
+ .slide:is(#slide-4,#slide-5,#slide-6,#slide-14)>.photo,.slide#slide-14>.attendance-sheet{grid-column:1;grid-row:2}
+ .slide#slide-4>.multi-content,.slide#slide-5>.notebook-content,.slide#slide-6>.build-content,.slide#slide-14>.attendance-info{grid-column:2;grid-row:2}
+ .slide#slide-15>.closing-content{grid-column:1;grid-row:2}.slide#slide-15>.resource-panel{grid-column:2;grid-row:2}
+ .slide#slide-3>.parts-content{grid-column:2;grid-row:1}.slide#slide-3>.parts-photo{grid-column:1;grid-row:1;max-height:none;aspect-ratio:3/4}.slide#slide-3>.rail{grid-row:2}
+ .slide.cover.active{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:480px;gap:0}
+ .cover .cover-copy{grid-column:1;grid-row:1;align-self:center}.cover .cover-photo{grid-column:2;grid-row:1/3;width:100%;height:100%;aspect-ratio:auto}.cover-foot{grid-column:1;grid-row:2;align-self:end}
+}
+@media screen and (max-width:719px){
+ .app-header{padding:0 16px;font-size:11px}
+ .deck-shell{width:calc(100% - 20px);margin-top:8px}.slide{padding:24px 20px;gap:22px;min-height:calc(100dvh - 150px)}
+ .slide h2{font-size:27px}.slide h3{font-size:21px}.slide .sub{font-size:17px}.slide .eyebrow{font-size:12px}
+ .slide .line-block p,.slide .signal p,.slide .prompt p,.slide .skill-note p,.slide .attendance-info p,.slide .result-meta p{font-size:17px}
+ .overview-grid,.result-layout{grid-template-columns:minmax(0,1fr);gap:22px}.overview-grid>.photo{order:-1;aspect-ratio:16/10}.overview-list li{padding:15px 0}.overview-list h3{font-size:20px}
+ .parts-rows div{padding:0 5px}.parts-rows b{font-size:26px}.parts-rows span{font-size:16px}
+ .flow,.judgement-main{grid-template-columns:minmax(0,1fr);gap:24px}.flow-step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 15px;padding-top:20px}.flow-step .step-no{width:40px;height:40px;font-size:17px;grid-column:1;grid-row:1/4}.flow-step h3{grid-column:2;margin:0 0 8px}.flow-step p{grid-column:2;font-size:17px;line-height:1.7}.flow-step .platform{grid-column:2}.flow-step br{display:none}
+ .signal h3{margin:14px 0 12px}.signal .signal-kicker{font-size:15px}.signal p.detail{font-size:16px}.judgement-callout{font-size:17px}
+ .gallery-mosaic{gap:9px}.gallery-mosaic .photo:first-child{aspect-ratio:4/3}
+ .deliverable{grid-template-columns:32px minmax(0,1fr);padding:16px 0}.deliverable span{font-size:18px}.deliverable b{font-size:22px}
+ .result-layout .result-open{width:100%;justify-content:center}.site-visual{height:260px}.site-visual .outline-window{padding:22px;width:84%}.outline-window h3{font-size:27px}.result-index{font-size:62px}
+ .attendance-actions{display:grid;grid-template-columns:1fr}.attendance-actions button,.attendance-actions a{text-align:center;justify-content:center}
+ .controls{grid-template-columns:38px 48px 38px repeat(4,minmax(0,1fr));gap:2px;padding:8px 7px calc(8px + env(safe-area-inset-bottom,0px));min-height:64px}.controls button{font-size:12px;padding:7px 2px}.controls .count{font-size:13px}.controls .arrow{font-size:27px}
+ #notes-open,#fullscreen,#print{font-size:0}#notes-open:after{content:'備註';font-size:12px}#fullscreen:after{content:'全螢幕';font-size:12px}#print:after{content:'列印';font-size:12px}body:is(:fullscreen,.presentation-mode) #fullscreen:after{content:'離開'}
+ .toc-list{grid-template-columns:1fr}.dialog-head{padding:14px 18px}.dialog-head h2{font-size:19px}.notes-content{font-size:17px;padding:20px}
+ .attendance-dialog .dialog-head{padding:14px 15px;gap:10px}.attendance-dialog h2{font-size:16px}.attendance-toolbar{gap:5px}.attendance-toolbar button,.attendance-toolbar a{padding:7px 9px;font-size:12px;min-height:40px}.attendance-pane{padding:15px}
+ .cover .cover-copy{padding:28px 24px}.cover h1{font-size:clamp(34px,8.5vw,44px)}.cover .cover-sub{font-size:19px}.cover-foot{padding:17px 24px}
+ body:is(:fullscreen,.presentation-mode) .deck-shell{width:calc(100% - 20px);margin-top:8px}
+}
+
 </style>
 </head>
 <body>
@@ -178,7 +289,7 @@ dialog{padding:0;border:0;border-radius:12px;color:var(--ink);box-shadow:0 22px 
 </section>
 </main>
 
-<nav class="controls" aria-label="簡報控制列"><button class="arrow" id="prev" aria-label="上一頁" title="上一頁（←）">‹</button><span class="count" id="count" aria-live="polite">01 / 15</span><button class="arrow" id="next" aria-label="下一頁" title="下一頁（→ 或空白鍵）">›</button><span class="hint">← → 翻頁　F 全螢幕　O 目錄</span><span class="grow"></span><button id="toc-open" title="開啟目錄（O）">目錄</button><button id="notes-open" title="查看本頁講者備註（N）">講者備註</button><button id="fullscreen" title="切換全螢幕（F）">全螢幕</button><button id="print" title="列印全部投影片或另存 PDF（P）">列印／PDF</button></nav>
+<nav class="controls" aria-label="簡報控制列"><button class="arrow" id="prev" aria-label="上一頁" title="上一頁（←）">‹</button><span class="count" id="count" aria-live="polite">01 / 15</span><button class="arrow" id="next" aria-label="下一頁" title="下一頁（→ 或空白鍵）">›</button><span class="hint">← → 翻頁　F 全螢幕　O 目錄</span><span class="grow"></span><button id="toc-open" title="開啟目錄（O）">目錄</button><button aria-label="講者備註" id="notes-open" title="查看本頁講者備註（N）">講者備註</button><button aria-label="全螢幕" id="fullscreen" title="切換全螢幕（F）">全螢幕</button><button aria-label="列印或另存PDF" id="print" title="列印全部投影片或另存 PDF（P）">列印／PDF</button></nav>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <dialog id="toc" class="toc" aria-labelledby="toc-title"><div class="dialog-head"><h2 id="toc-title">簡報目錄</h2><button class="close" data-close aria-label="關閉目錄">×</button></div><ol class="toc-list" id="toc-list"></ol></dialog>
 <dialog id="notes" class="notes" aria-labelledby="notes-title"><div class="dialog-head"><h2 id="notes-title">講者備註</h2><button class="close" data-close aria-label="關閉講者備註">×</button></div><div class="notes-content" id="notes-content"></div></dialog>
@@ -214,7 +325,7 @@ const speakerNotes=[
 ];
 let index=0;
 const pad=n=>String(n).padStart(2,'0');
-function fit(){shell.style.setProperty('--scale',shell.clientWidth/1280)}
+function fit(){shell.style.setProperty('--scale',matchMedia('(max-width:1100px)').matches?1:shell.clientWidth/1280)}
 function show(n,updateHash=true){
  index=Math.max(0,Math.min(slides.length-1,n));
  slides.forEach((s,i)=>{s.classList.toggle('active',i===index);s.setAttribute('aria-hidden',String(i!==index));s.inert=i!==index});
@@ -222,10 +333,11 @@ function show(n,updateHash=true){
  document.getElementById('prev').disabled=index===0;document.getElementById('next').disabled=index===slides.length-1;
  document.getElementById('progress').style.width=((index+1)/slides.length*100)+'%';
  document.title=slides[index].dataset.title+'｜內埔農工 AI 研習';
+ if(updateHash&&matchMedia('(max-width:1100px)').matches)window.scrollTo(0,0);
  if(updateHash){try{history.replaceState(null,'','#'+(index+1))}catch{location.hash=String(index+1)}}
 }
 function fromHash(){const value=Number(location.hash.slice(1));show(Number.isFinite(value)&&value>0?Math.floor(value)-1:0,false)}
-function updateScreenMode(){document.getElementById('fullscreen').textContent=document.fullscreenElement||document.body.classList.contains('presentation-mode')?'離開全螢幕':'全螢幕';fit()}
+function updateScreenMode(){document.getElementById('fullscreen').textContent=document.fullscreenElement||document.body.classList.contains('presentation-mode')?'離開全螢幕':'全螢幕';document.getElementById('fullscreen').setAttribute('aria-label',document.getElementById('fullscreen').textContent);fit()}
 async function toggleFullscreen(){
  if(document.fullscreenElement){await document.exitFullscreen();return}
  if(document.body.classList.contains('presentation-mode')){document.body.classList.remove('presentation-mode');updateScreenMode();return}
@@ -255,7 +367,7 @@ const attendanceDialog=document.getElementById('attendance-dialog'),attendancePa
 let attendanceZoom=1;
 function sizeAttendance(){
  if(!attendanceDialog.open)return;
- const ratio=1369/1937,availableWidth=attendancePane.clientWidth-48,availableHeight=attendancePane.clientHeight-48;
+ const paneStyle=getComputedStyle(attendancePane),ratio=1369/1937,availableWidth=attendancePane.clientWidth-parseFloat(paneStyle.paddingLeft)-parseFloat(paneStyle.paddingRight),availableHeight=attendancePane.clientHeight-parseFloat(paneStyle.paddingTop)-parseFloat(paneStyle.paddingBottom);
  const baseWidth=Math.min(availableWidth,availableHeight*ratio);
  attendanceImage.style.width=(baseWidth*attendanceZoom)+'px';
  document.getElementById('attendance-zoom-level').textContent=Math.round(attendanceZoom*100)+'%';
